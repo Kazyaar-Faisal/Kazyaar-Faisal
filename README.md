@@ -1,4 +1,4 @@
-# Syed Asad Abbas Shah (Syed-Asad-Abbas-Shah)
+# Syed Asad Abbas Shah 
 
 <p align="center">
   <img src="assets/header.svg" alt="Syed Asad Abbas Shah Profile Header" width="100%" />
