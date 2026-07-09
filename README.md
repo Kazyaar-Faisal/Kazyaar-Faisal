@@ -95,16 +95,25 @@ I build and compile my projects on **CachyOS Linux**—a performance-optimized d
 
 <p align="center">
   <a href="https://github.com/Syed-Asad-Abbas-Shah">
-    <img src="https://github-readme-stats.vercel.app/api?username=Syed-Asad-Abbas-Shah&show_icons=true&theme=default&bg_color=ffffff&title_color=1D99F3&text_color=475569&icon_color=1DC7B5&border_color=e2e8f0&cache_seconds=1800&include_all_commits=true&count_private=true" alt="Syed Asad Abbas Shah's GitHub Stats" height="180" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Syed-Asad-Abbas-Shah&theme=default" alt="Syed Asad Abbas Shah's GitHub Stats" height="180" />
   </a>
   <a href="https://github.com/Syed-Asad-Abbas-Shah">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Syed-Asad-Abbas-Shah&layout=compact&theme=default&bg_color=ffffff&title_color=1D99F3&text_color=475569&icon_color=1DC7B5&border_color=e2e8f0&cache_seconds=1800&langs_count=8" alt="Syed Asad Abbas Shah's Top Languages" height="180" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Syed-Asad-Abbas-Shah&theme=default" alt="Syed Asad Abbas Shah's Top Languages by Repo" height="180" />
+  </a>
+  <a href="https://github.com/Syed-Asad-Abbas-Shah">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Syed-Asad-Abbas-Shah&theme=default" alt="Syed Asad Abbas Shah's Top Languages by Commit" height="180" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Syed-Asad-Abbas-Shah">
     <img src="https://github-readme-streak-stats.herokuapp.com/?user=Syed-Asad-Abbas-Shah&theme=default&background=ffffff&ring=1DC7B5&fire=1D99F3&currStreakLabel=1D99F3&border=e2e8f0" alt="Syed Asad Abbas Shah's GitHub Streak" height="180" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Syed-Asad-Abbas-Shah">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Syed-Asad-Abbas-Shah&theme=default" alt="Syed Asad Abbas Shah's Contribution Graph" width="95%" />
   </a>
 </p>
 
