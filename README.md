@@ -93,17 +93,19 @@ I build and compile my projects on **CachyOS Linux**—a performance-optimized d
 <img src="assets/title_analytics.svg" alt="📊 GitHub Analytics" height="40" />
 <br/><br/>
 
-<p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Syed-Asad-Abbas-Shah&show_icons=true&theme=dark&bg_color=020617&title_color=1DC7B5&text_color=94a3b8&icon_color=1D99F3&border_color=1e293b" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Syed-Asad-Abbas-Shah&show_icons=true&theme=default&bg_color=ffffff&title_color=1D99F3&text_color=475569&icon_color=1DC7B5&border_color=e2e8f0" />
-    <img alt="Syed Asad Abbas Shah's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Syed-Asad-Abbas-Shah&show_icons=true&theme=default" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Syed-Asad-Abbas-Shah&layout=compact&theme=dark&bg_color=020617&title_color=1DC7B5&text_color=94a3b8&icon_color=1D99F3&border_color=1e293b" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Syed-Asad-Abbas-Shah&layout=compact&theme=default&bg_color=ffffff&title_color=1D99F3&text_color=475569&icon_color=1DC7B5&border_color=e2e8f0" />
-    <img alt="Syed Asad Abbas Shah's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Syed-Asad-Abbas-Shah&layout=compact&theme=default" />
-  </picture>
+<p align="center">
+  <a href="https://github.com/Syed-Asad-Abbas-Shah">
+    <img src="https://github-readme-stats.vercel.app/api?username=Syed-Asad-Abbas-Shah&show_icons=true&theme=default&bg_color=ffffff&title_color=1D99F3&text_color=475569&icon_color=1DC7B5&border_color=e2e8f0&cache_seconds=1800&include_all_commits=true&count_private=true" alt="Syed Asad Abbas Shah's GitHub Stats" height="180" />
+  </a>
+  <a href="https://github.com/Syed-Asad-Abbas-Shah">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Syed-Asad-Abbas-Shah&layout=compact&theme=default&bg_color=ffffff&title_color=1D99F3&text_color=475569&icon_color=1DC7B5&border_color=e2e8f0&cache_seconds=1800&langs_count=8" alt="Syed Asad Abbas Shah's Top Languages" height="180" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Syed-Asad-Abbas-Shah">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Syed-Asad-Abbas-Shah&theme=default&background=ffffff&ring=1DC7B5&fire=1D99F3&currStreakLabel=1D99F3&border=e2e8f0" alt="Syed Asad Abbas Shah's GitHub Streak" height="180" />
+  </a>
 </p>
 
 ---
