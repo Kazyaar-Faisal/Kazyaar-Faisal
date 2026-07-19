@@ -82,7 +82,6 @@ I build and compile my projects on **CachyOS Linux**—a performance-optimized d
 | Project | Stack &amp; Tools | Core Description | Status |
 | :--- | :--- | :--- | :---: |
 | [⚡ **ATX Power Supply V2**](https://github.com/Syed-Asad-Abbas-Shah/ATX-Power-Supply-V2) | `KiCad` `Hardware` `Regulators` | Custom-designed desktop laboratory linear regulated power supply with multi-layer PCB layout. | `Schematic Complete` |
-| [🍳 **kitchen-lexicon-android**](https://github.com/Syed-Asad-Abbas-Shah/kitchen-lexicon-android) | `Kotlin` `Compose` `Android SDK` | Premium, native Material 3 kitchen glossary featuring vector paths and offline sound synthesis. | `Complete` |
 | [⚙️ **alu-simulator**](https://github.com/Syed-Asad-Abbas-Shah/alu-simulator) | `C` `GCC` `Digital Logic` | Gate-level hardware simulator in C mapping physical-to-logical arithmetic logic unit CPU flows. | `Complete` |
 | [📈 **Coding-Journey**](https://github.com/Syed-Asad-Abbas-Shah/Coding-Journey) | `C++` `Python` `Systems` | Structured daily progress tracker mapping algorithms, syntax patterns, and firmware scripting. | `Active` |
 
