@@ -118,5 +118,5 @@ I build and compile my projects on **CachyOS Linux**—a performance-optimized d
 </div>
 
 <p align="center">
-  <sub>Generated with precision. Engineered with <b>Google Antigravity 2.0</b>.</sub>
+  <sub>Generated with precision. Engineered with <b>CachyOS Era</b>.</sub>
 </p>
