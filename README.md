@@ -94,11 +94,6 @@ I build and compile my projects on **CachyOS Linux**—a performance-optimized d
 <br/><br/>
 
 <p align="center">
-  <img src="assets/infographic.svg" alt="Engineering &amp; Architecture Matrix Infographic" width="100%" />
-</p>
-<br/>
-
-<p align="center">
   <a href="https://github.com/Syed-Asad-Abbas-Shah">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Syed-Asad-Abbas-Shah&theme=tokyonight" alt="Syed Asad Abbas Shah's GitHub Stats" height="180" />
   </a>
