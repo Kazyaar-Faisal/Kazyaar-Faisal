@@ -1,15 +1,15 @@
-# Syed Kazyaar Faisal
+# Kazyaar Faisal
 
 <p align="center">
-  <img src="assets/header.svg" alt="Syed Kazyaar Faisal Profile Header" width="100%" />
+  <img src="assets/header.svg" alt="Kazyaar Faisal Profile Header" width="100%" />
 </p>
 
 <img src="assets/title_about.svg" alt="📌 About Me" height="40" />
 <br/><br/>
 
-<img src="assets/profile.jpg" width="160" align="right" alt="Syed Kazyaar Faisal" title="Syed Kazyaar Faisal" style="border-radius: 12px; box-shadow: 0 8px 16px rgba(0,0,0,0.15); margin-left: 20px; margin-bottom: 20px;" />
+<img src="assets/profile.jpg" width="160" align="right" alt="Kazyaar Faisal" title="Kazyaar Faisal" style="border-radius: 12px; box-shadow: 0 8px 16px rgba(0,0,0,0.15); margin-left: 20px; margin-bottom: 20px;" />
 
-Welcome to the official GitHub profile of **Syed Kazyaar Faisal**,  I am a Computer Engineering Technology student specializing in hardware co-design, Linux systems automation, and computer networking and architecture era.
+Welcome to the official GitHub profile of **Kazyaar Faisal**,  I am a Computer Engineering Technology student specializing in hardware co-design, Linux systems automation, and computer networking and architecture era.
 
 ### 🐧 Workstation & OS Environment
 I build and compile my projects on **CachyOS Linux**—a performance-optimized distribution built on top of Arch Linux, paired with the highly customizable **KDE Plasma 6.7** desktop environment (featuring unified design themes across terminal environments and the Dolphin file manager).
@@ -81,7 +81,7 @@ I build and compile my projects on **CachyOS Linux**—a performance-optimized d
 
 | Project | Stack &amp; Tools | Core Description | Status |
 | :--- | :--- | :--- | :---: |
-| [💻 **linux-hardware-audit-lab**](https://github.com/Kazyaar-Faisal/Syed-Kazyaar-Cachyos-Hardware-lab) | `Linux` `Bash` `SysAdmin` `CachyOS` | Professional Linux hardware audit lab — live commands, real outputs, and systems engineering analysis. | `Complete` |
+| [💻 **linux-hardware-audit-lab**](https://github.com/Kazyaar-Faisal/Kazyaar-Cachyos-Hardware-lab) | `Linux` `Bash` `SysAdmin` `CachyOS` | Professional Linux hardware audit lab — live commands, real outputs, and systems engineering analysis. | `Complete` |
 | [⚡ **ATX Power Supply V2**](https://github.com/Kazyaar-Faisal/ATX-Power-Supply-V2) | `KiCad` `Hardware` `Regulators` | Custom-designed desktop laboratory linear regulated power supply with multi-layer PCB layout. | `Schematic Complete` |
 | [⚙️ **alu-simulator**](https://github.com/Kazyaar-Faisal/alu-simulator) | `C` `GCC` `Digital Logic` | Gate-level hardware simulator in C mapping physical-to-logical arithmetic logic unit CPU flows. | `Complete` |
 | [📈 **Coding-Journey**](https://github.com/Kazyaar-Faisal/Coding-Journey) | `C++` `Python` `Systems` | Structured daily progress tracker mapping algorithms, syntax patterns, and firmware scripting. | `Active` |
@@ -95,26 +95,26 @@ I build and compile my projects on **CachyOS Linux**—a performance-optimized d
 
 <p align="center">
   <a href="https://github.com/Kazyaar-Faisal">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kazyaar-Faisal&theme=tokyonight" alt="Syed Kazyaar Faisal's GitHub Stats" height="180" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kazyaar-Faisal&theme=tokyonight" alt="Kazyaar Faisal's GitHub Stats" height="180" />
   </a>
   <a href="https://github.com/Kazyaar-Faisal">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kazyaar-Faisal&theme=tokyonight" alt="Syed Kazyaar Faisal's Top Languages by Repo" height="180" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kazyaar-Faisal&theme=tokyonight" alt="Kazyaar Faisal's Top Languages by Repo" height="180" />
   </a>
   <a href="https://github.com/Kazyaar-Faisal">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kazyaar-Faisal&theme=tokyonight" alt="Syed Kazyaar Faisal's Top Languages by Commit" height="180" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kazyaar-Faisal&theme=tokyonight" alt="Kazyaar Faisal's Top Languages by Commit" height="180" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Kazyaar-Faisal">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kazyaar-Faisal&theme=react-dark&hide_border=true&area=true" alt="Syed Kazyaar Faisal's Activity Graph" width="98%" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kazyaar-Faisal&theme=react-dark&hide_border=true&area=true" alt="Kazyaar Faisal's Activity Graph" width="98%" />
   </a>
 </p>
 
 ---
 
 <div align="center">
-  <sub><b>Index Terms & Search Tags:</b> Syed Kazyaar Faisal | Syed Kazyaar | Kazyaar Faisal | Kazyaar-Faisal | Linux Hardware Audit Lab | Computer Engineering Student | CachyOS Developer | KDE Plasma 6.7</sub>
+  <sub><b>Index Terms & Search Tags:</b> Kazyaar Faisal | Kazyaar | Kazyaar Faisal | Kazyaar-Faisal | Linux Hardware Audit Lab | Computer Engineering Student | CachyOS Developer | KDE Plasma 6.7</sub>
 </div>
 
 <p align="center">
