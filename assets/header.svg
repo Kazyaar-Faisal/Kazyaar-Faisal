@@ -155,36 +155,36 @@
 
     <g transform="translate(20, 0)">
       <!-- Subtitle/Label -->
-      <text x="0" y="65" class="title-label">System Architecture &amp; Hardware Design</text>
+      <text x="0" y="65" class="title-label">Networking &amp; Linux Systems</text>
       
       <!-- Main Title -->
       <text x="0" y="110" class="title-name">Kazyaar Faisal</text>
       
       <!-- Description -->
-      <text x="0" y="145" class="tagline">Computer Engineering student specializing in <tspan class="tagline-bold">hardware-software co-design</tspan>,</text>
-      <text x="0" y="165" class="tagline">Linux systems performance tuning, and robust network architectures.</text>
+      <text x="0" y="145" class="tagline">Computer networking, <tspan class="tagline-bold">Linux systems</tspan>, and security fundamentals.</text>
+      <text x="0" y="165" class="tagline">Learning Python for network automation and systems tooling.</text>
       
       <!-- Monospace Tech Badges -->
       <g transform="translate(0, 185)">
-        <!-- Badge 1: CachyOS -->
+        <!-- Badge 1: Networking -->
         <g transform="translate(0, 0)">
+          <rect x="0" y="0" width="112" height="24" class="badge-bg" />
+          <text x="10" y="16" class="badge-text">FOCUS: NETWORK</text>
+        </g>
+        <!-- Badge 2: CachyOS -->
+        <g transform="translate(122, 0)">
           <rect x="0" y="0" width="105" height="24" class="badge-bg" />
           <text x="10" y="16" class="badge-text">OS: CACHYOS</text>
         </g>
-        <!-- Badge 2: Arch Linux -->
-        <g transform="translate(115, 0)">
-          <rect x="0" y="0" width="85" height="24" class="badge-bg" />
-          <text x="10" y="16" class="badge-text">ARCH_LINUX</text>
+        <!-- Badge 3: Python learning -->
+        <g transform="translate(237, 0)">
+          <rect x="0" y="0" width="120" height="24" class="badge-bg" />
+          <text x="10" y="16" class="badge-text">PYTHON: LEARN</text>
         </g>
-        <!-- Badge 3: KDE Plasma -->
-        <g transform="translate(210, 0)">
-          <rect x="0" y="0" width="105" height="24" class="badge-bg" />
-          <text x="10" y="16" class="badge-text">DE: PLASMA_6</text>
-        </g>
-        <!-- Badge 4: KiCad -->
-        <g transform="translate(325, 0)">
-          <rect x="0" y="0" width="95" height="24" class="badge-bg" />
-          <text x="10" y="16" class="badge-text">EDA: KICAD</text>
+        <!-- Badge 4: Linux systems -->
+        <g transform="translate(367, 0)">
+          <rect x="0" y="0" width="115" height="24" class="badge-bg" />
+          <text x="10" y="16" class="badge-text">LINUX: SYSTEMS</text>
         </g>
       </g>
     </g>

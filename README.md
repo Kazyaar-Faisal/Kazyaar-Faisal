@@ -14,7 +14,7 @@
 
 <img src="assets/title_about.svg" alt="About Me" height="40" />
 
-I am a Computer Engineering Technology student with a networking-first focus. My main interests are Linux systems, computer networks, network security fundamentals, automation, and reliable infrastructure. I build practical labs, document what I learn, and use software and hardware knowledge to understand systems end to end.
+I am a Computer Engineering Technology student with a networking-first focus. My main interests are Linux systems, computer networks, network security fundamentals, automation, and reliable infrastructure. I am currently strengthening my Python skills specifically for network automation and systems tooling. I build practical labs, document what I learn, and use software and hardware knowledge to understand systems end to end.
 
 ### Professional focus
 
@@ -22,12 +22,12 @@ I am a Computer Engineering Technology student with a networking-first focus. My
 | :--- | :--- |
 | **Primary** | Computer networking, network architecture, protocols, troubleshooting, and security fundamentals |
 | **Primary** | Linux administration, CachyOS/Arch systems, performance tuning, shell automation, and service configuration |
-| **Supporting** | Python and C/C++ for automation, systems programming, and networking tools |
-| **Supporting** | Hardware analysis, digital logic, and embedded concepts that strengthen systems understanding |
+| **Learning** | Python for network automation, scripting, and systems tooling |
+| **Foundations** | C/C++ fundamentals and hardware concepts that support deeper systems understanding |
 
 ### What I am building toward
 
-My goal is to grow into a networking and Linux systems professional who can design, configure, troubleshoot, and secure practical computing environments. I am also strengthening my foundations for CCNA and CompTIA Network+ study and future graduate-level work in networking, systems, or embedded infrastructure.
+My goal is to grow into a networking and Linux systems professional who can design, configure, troubleshoot, monitor, and secure practical computing environments. I am building toward CCNA and CompTIA Network+ study while developing Python gradually through real networking tasks rather than claiming advanced programming expertise.
 
 <img src="assets/title_dashboard.svg" alt="Technology Stack" height="40" />
 
@@ -35,7 +35,7 @@ My goal is to grow into a networking and Linux systems professional who can desi
   <thead>
     <tr>
       <th align="center" width="33%">Linux &amp; networking</th>
-      <th align="center" width="33%">Programming &amp; automation</th>
+      <th align="center" width="33%">Python &amp; automation</th>
       <th align="center" width="33%">Supporting engineering</th>
     </tr>
   </thead>
@@ -82,7 +82,7 @@ These projects represent practical systems work. Networking and Linux remain the
 - Linux administration and performance tuning on CachyOS/Arch.
 - Network architecture, TCP/IP concepts, routing, switching, and troubleshooting.
 - Network security, service hardening, monitoring, and reliable configuration.
-- Bash and Python automation for repeatable system and network tasks.
+- Bash and beginner-to-intermediate Python learning for repeatable system and network tasks.
 - Hardware and embedded foundations as part of a complete systems view.
 
 <img src="assets/title_analytics.svg" alt="Live GitHub Activity" height="40" />
