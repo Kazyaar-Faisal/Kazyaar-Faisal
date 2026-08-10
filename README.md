@@ -89,10 +89,10 @@ These projects represent practical systems work. Networking and Linux remain the
 
 <p align="center">
   <a href="https://github.com/Kazyaar-Faisal">
-    <img src="https://github-readme-stats.vercel.app/api?username=Kazyaar-Faisal&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="Live GitHub statistics for Kazyaar Faisal" height="180" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kazyaar-Faisal&theme=tokyonight" alt="Live GitHub statistics for Kazyaar Faisal" height="180" />
   </a>
   <a href="https://github.com/Kazyaar-Faisal">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kazyaar-Faisal&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Public repository languages for Kazyaar Faisal" height="180" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kazyaar-Faisal&theme=tokyonight" alt="Public repository languages for Kazyaar Faisal" height="180" />
   </a>
 </p>
 
